@@ -1,0 +1,71 @@
+/* styles.css */
+
+/* Add the following CSS rules to create the transparent body image */
+.custom-background-image {
+    background-image: url('https://source.unsplash.com/500x400/?coding,python');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.nodec {
+    text-decoration: none;
+    color: rgb(21, 20, 20); /* Light shade of black as default color */
+}
+
+.nodec:hover {
+    color: black; /* Pure black on hovering */
+}
+
+/* #askQuestionButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; /* To ensure the button is above other elements 
+}
+*/
+
+/* #addCommentButton{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; /* To ensure the button is above other elements 
+} */
+
+
+
+#lnk {
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer; /* Change mouse pointer to hand on hover */
+    transition: color 0.3s; /* Add a smooth color transition */
+}
+
+/* Apply hover effect */
+#lnk:hover {
+    color: red; /* Change link color on hover */
+    text-decoration: underline; /* Maintain underline on hover */
+}
+
+/* 
+ $sql="SELECT * FROM `categories` WHERE category_id=$id";
+    $result1=mysqli_query($conn,$sql1);
+    while($row=mysqli_fetch_assoc($result)){
+        $catname=$row['category_name'];
+        $catdesc=$row['category_description'];
+    }
+*/
+
+#incon{
+    background-color: red;
+}
+
+
+body {
+    background-image: url('Partials/doodle1.png'), url('Partials/doodle2.png'), url('Partials/doodle3.png');
+    background-repeat: repeat, repeat, repeat;
+    background-position: center center, center center, center center;
+    overflow-x: hidden;
+}
